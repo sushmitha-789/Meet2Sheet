@@ -1,0 +1,4 @@
+webvtt-py
+nltk
+spacy
+ollama
