@@ -1,0 +1,67 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+<v PiriyaKumar Chandrasekaran> Um, good morning, everyone. Uh, let’s, like, start our daily scrum. 
+First, Uma Mahesh Padamati — can you give your update?
+
+00:00:03.500 --> 00:00:07.500
+<v Uma Mahesh Padamati> Sure, yeah. So, uh, yesterday I completed the login API 
+and, um, tested it in staging.
+
+00:00:06.800 --> 00:00:10.500
+<v Uma Mahesh Padamati> Today I’ll, like, work on integrating the authentication 
+with the mobile app.
+
+00:00:09.800 --> 00:00:12.500
+<v Uma Mahesh Padamati> No blockers from me.
+
+00:00:11.800 --> 00:00:13.500
+<v PiriyaKumar Chandrasekaran> Great, thanks Uma Mahesh Padamati. Uh, Sushmitha Madhiraju — your turn?
+
+00:00:12.800 --> 00:00:17.000
+<v Sushmitha Madhiraju> Yeah, so, uh, yesterday I worked on the dashboard UI 
+and fixed some, like, layout glitches.
+
+00:00:15.800 --> 00:00:20.000
+<v Sushmitha Madhiraju> Today I’ll, um, add the analytics charts, but— 
+uh, I’m still waiting on the API from backend.
+
+00:00:18.500 --> 00:00:21.000
+<v Uma Mahesh Padamati> Oh, yeah, Jagan Siva Prasad Koribilli’s got that, right?
+
+00:00:19.500 --> 00:00:23.000
+<v Jagan Siva Prasad Koribilli> Yeah, sorry to jump in — um, I actually finished 
+the analytics API yesterday.
+
+00:00:21.800 --> 00:00:26.000
+<v Jagan Siva Prasad Koribilli> Today I’ll, like, deploy it to staging so, uh, Sushmitha Madhiraju can hook it up.
+
+00:00:25.500 --> 00:00:27.500
+<v Sushmitha Madhiraju> Perfect, thanks. That unblocks me.
+
+00:00:26.800 --> 00:00:29.500
+<v PiriyaKumar Chandrasekaran> Awesome. Um, I’ll go last — yesterday I updated 
+the sprint backlog.
+
+00:00:28.500 --> 00:00:32.000
+<v PiriyaKumar Chandrasekaran> Today I’ll review the pull requests on the payment module. 
+No blockers for me.
+
+00:00:31.000 --> 00:00:34.500
+<v Uma Mahesh Padamati> Uh, quick question, PiriyaKumar Chandrasekaran — are we merging 
+before the release branch cut?
+
+00:00:33.800 --> 00:00:36.500
+<v PiriyaKumar Chandrasekaran> Oh, right, um, yes. Please get them merged today.
+
+00:00:35.500 --> 00:00:37.800
+<v Sushmitha Madhiraju> Uh, sorry, does that include the hotfix PR too?
+
+00:00:36.800 --> 00:00:39.500
+<v PiriyaKumar Chandrasekaran> Yep, all of them. Uh, I’ll double-check with QA though.
+
+00:00:38.500 --> 00:00:41.000
+<v Jagan Siva Prasad Koribilli> Cool, sounds good.
+
+00:00:40.000 --> 00:00:42.500
+<v PiriyaKumar Chandrasekaran> Alright, thanks everyone. Um, let’s sync again tomorrow.
