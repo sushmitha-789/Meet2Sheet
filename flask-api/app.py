@@ -70,11 +70,11 @@ def preprocess_transcript(vtt_file_path):
 
     return cleaned_transcript
 
-def generate_summaries(c_transcript):
+def generate_summaries(cleaned_transcript):
     """Generate summaries for each speaker using Groq API."""
     summaries = {}
-    
-    for speaker, text in c_transcript.items():
+
+    for speaker, text in cleaned_transcript.items():
         # More explicit prompt for JSON formatting
         prompt = (
             f"Analyze this scrum meeting update from {speaker}: '{text}'\n\n"

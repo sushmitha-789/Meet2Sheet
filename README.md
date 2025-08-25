@@ -202,17 +202,4 @@ python app.py
 4. Push to branch (`git push origin feature/amazing-feature`)
 5. Open Pull Request
 
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## 🆘 Support
-
-For issues and questions:
-- Create GitHub issues for bugs
-- Check existing issues before creating new ones
-- Provide sample VTT files for reproduction
-
----
-
-Built with ❤️ using Flask, Node.js, Groq AI, and Zoho APIs
+Built using Flask, Node.js, Groq AI, and Zoho APIs
