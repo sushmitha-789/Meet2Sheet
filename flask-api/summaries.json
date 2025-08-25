@@ -1,0 +1,58 @@
+{
+  "alice": {
+    "tasks": [
+      {
+        "description": "review pull requests on payment module",
+        "status": "in progress",
+        "blockers": "none"
+      },
+      {
+        "description": "update sprint backlog",
+        "status": "completed",
+        "blockers": "none"
+      }
+    ]
+  },
+  "bob": {
+    "tasks": [
+      {
+        "description": "login API",
+        "status": "completed",
+        "blockers": "none"
+      },
+      {
+        "description": "integrating authentication with mobile app",
+        "status": "planned",
+        "blockers": "none"
+      }
+    ]
+  },
+  "carol": {
+    "tasks": [
+      {
+        "description": "Worked on dashboard UI and fixed layout glitches",
+        "status": "completed",
+        "blockers": "none"
+      },
+      {
+        "description": "Add analytics charts to dashboard",
+        "status": "planned",
+        "blockers": "waiting for API from backend"
+      }
+    ]
+  },
+  "dave": {
+    "tasks": [
+      {
+        "description": "finished the analytics API",
+        "status": "completed",
+        "blockers": "none"
+      },
+      {
+        "description": "deploy it to staging so Carol can hook it up",
+        "status": "planned",
+        "blockers": "none"
+      }
+    ]
+  }
+}

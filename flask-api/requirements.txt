@@ -1,0 +1,7 @@
+webvtt-py
+nltk
+spacy
+groq
+python-dotenv
+flask
+werkzeug

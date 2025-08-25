@@ -1,0 +1,21 @@
+alice:
+, good morning, everyone. , let’s, , start our daily scrum. 
+First, Bob — can you give your update? Great, thanks Bob. , Carol — your turn? Awesome. , I’ll go last — yesterday I updated 
+the sprint backlog. Today I’ll review the pull requests on the payment module. 
+No blockers for me. Oh, right, , yes. Please get them merged today. Yep, all of them. , I’ll double-check with QA though. Alright, thanks everyone. , let’s sync again tomorrow.
+
+bob:
+Sure, yeah. So, , yesterday I completed the login API 
+and, , tested it in staging. Today I’ll, , work on integrating the authentication 
+with the mobile app. No blockers from me. Oh, yeah, Dave’s got that, right? , quick question, Alice — are we merging 
+before the release branch cut?
+
+carol:
+Yeah, so, , yesterday I worked on the dashboard UI 
+and fixed some, , layout glitches. Today I’ll, , add the analytics charts, but— 
+, I’m still waiting on the API from backend. Perfect, thanks. That unblocks me. , sorry, does that include the hotfix PR too?
+
+dave:
+Yeah, sorry to jump in — , I actually finished 
+the analytics API yesterday. Today I’ll, , deploy it to staging so, , Carol can hook it up. Cool, sounds good.
+
